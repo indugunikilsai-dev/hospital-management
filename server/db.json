@@ -1,0 +1,3298 @@
+{
+  "hospital": {
+    "name": "CarePlus Multispeciality Hospital",
+    "tagline": "Compassionate care, advanced medicine",
+    "address": "Road No. 12, Banjara Hills, Hyderabad, Telangana 500034",
+    "phone": "+91 40 2345 1000",
+    "emergencyPhone": "108 / +91 40 2345 9999",
+    "email": "care@careplus.example",
+    "openingHours": "OPD: Mon-Sat 8:00 AM - 8:00 PM · Emergency: 24x7",
+    "taxRate": 0.05,
+    "currency": "INR",
+    "cancellationPolicy": "Appointments can be cancelled or rescheduled up to 2 hours before the slot. Paid consultation fees for cancelled appointments are refunded within 5-7 working days."
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Rohan Patel",
+      "email": "patient@hms.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 1,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 98765 43210",
+      "active": true,
+      "createdAt": "2026-05-23T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:59:51.404Z",
+      "updatedAt": "2026-12-09T06:59:51.404Z"
+    },
+    {
+      "id": 2,
+      "name": "Aisha Khan",
+      "email": "aisha.khan@example.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 2,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 91234 56780",
+      "active": true,
+      "createdAt": "2026-06-07T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:06:26.208Z",
+      "updatedAt": "2026-12-09T06:06:26.208Z"
+    },
+    {
+      "id": 3,
+      "name": "Suresh Kumar",
+      "email": "suresh.kumar@example.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 3,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 99887 76655",
+      "active": true,
+      "createdAt": "2026-06-22T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Divya Menon",
+      "email": "divya.menon@example.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 4,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 90000 11122",
+      "active": true,
+      "createdAt": "2026-07-07T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Aarav Joshi",
+      "email": "aarav.joshi@example.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 5,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 95555 44433",
+      "active": true,
+      "createdAt": "2026-07-22T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Fatima Shaikh",
+      "email": "fatima.shaikh@example.com",
+      "password": "patient123",
+      "role": "patient",
+      "patientId": 6,
+      "doctorId": null,
+      "adminId": null,
+      "phone": "+91 93333 22211",
+      "active": true,
+      "createdAt": "2026-08-06T09:00:00.000Z"
+    },
+    {
+      "id": 102,
+      "name": "Dr. Arjun Mehta",
+      "email": "arjun.mehta@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 1,
+      "adminId": null,
+      "phone": "+91 40 2345 1107",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:06:26.486Z",
+      "updatedAt": "2026-12-09T06:06:26.486Z"
+    },
+    {
+      "id": 103,
+      "name": "Dr. Priya Sharma",
+      "email": "priya.sharma@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 2,
+      "adminId": null,
+      "phone": "+91 40 2345 1114",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 104,
+      "name": "Dr. Rahul Verma",
+      "email": "rahul.verma@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 3,
+      "adminId": null,
+      "phone": "+91 40 2345 1121",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 105,
+      "name": "Dr. Kavya Reddy",
+      "email": "kavya.reddy@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 4,
+      "adminId": null,
+      "phone": "+91 40 2345 1128",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:06:26.635Z",
+      "updatedAt": "2026-12-09T06:06:26.635Z"
+    },
+    {
+      "id": 106,
+      "name": "Dr. Vikram Singh",
+      "email": "vikram.singh@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 5,
+      "adminId": null,
+      "phone": "+91 40 2345 1135",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 107,
+      "name": "Dr. Ananya Iyer",
+      "email": "ananya.iyer@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 6,
+      "adminId": null,
+      "phone": "+91 40 2345 1142",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 108,
+      "name": "Dr. Sneha Kapoor",
+      "email": "sneha.kapoor@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 7,
+      "adminId": null,
+      "phone": "+91 40 2345 1149",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 109,
+      "name": "Dr. Karthik Rao",
+      "email": "karthik.rao@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 8,
+      "adminId": null,
+      "phone": "+91 40 2345 1156",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 110,
+      "name": "Dr. Meera Nair",
+      "email": "doctor@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 9,
+      "adminId": null,
+      "phone": "+91 40 2345 1163",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z",
+      "lastLoginAt": "2026-12-12T10:09:49.590Z",
+      "updatedAt": "2026-12-12T10:09:49.590Z"
+    },
+    {
+      "id": 111,
+      "name": "Dr. Sanjay Gupta",
+      "email": "sanjay.gupta@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 10,
+      "adminId": null,
+      "phone": "+91 40 2345 1170",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 112,
+      "name": "Dr. Lakshmi Menon",
+      "email": "lakshmi.menon@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 11,
+      "adminId": null,
+      "phone": "+91 40 2345 1177",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 113,
+      "name": "Dr. Imran Khan",
+      "email": "imran.khan@hms.com",
+      "password": "doctor123",
+      "role": "doctor",
+      "patientId": null,
+      "doctorId": 12,
+      "adminId": null,
+      "phone": "+91 40 2345 1184",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 201,
+      "name": "Hospital Admin",
+      "email": "admin@hms.com",
+      "password": "admin123",
+      "role": "admin",
+      "patientId": null,
+      "doctorId": null,
+      "adminId": 1,
+      "phone": "+91 40 2345 1000",
+      "active": true,
+      "createdAt": "2025-11-04T09:00:00.000Z",
+      "lastLoginAt": "2026-12-12T10:10:14.445Z",
+      "updatedAt": "2026-12-12T10:10:14.446Z"
+    },
+    {
+      "id": 202,
+      "name": "Ravi Teja",
+      "email": "billing@hms.com",
+      "password": "admin123",
+      "role": "admin",
+      "patientId": null,
+      "doctorId": null,
+      "adminId": 2,
+      "phone": "+91 40 2345 1010",
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:06:26.881Z",
+      "updatedAt": "2026-12-09T06:06:26.881Z"
+    },
+    {
+      "id": 203,
+      "name": "Sunita Rao",
+      "email": "reception@hms.com",
+      "password": "admin123",
+      "role": "admin",
+      "patientId": null,
+      "doctorId": null,
+      "adminId": 3,
+      "phone": "+91 40 2345 1020",
+      "active": true,
+      "createdAt": "2025-12-14T09:00:00.000Z",
+      "lastLoginAt": "2026-12-09T06:06:27.010Z",
+      "updatedAt": "2026-12-09T06:06:27.010Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "name": "Hospital Admin",
+      "email": "admin@hms.com",
+      "phone": "+91 40 2345 1000",
+      "designation": "Hospital Administrator",
+      "department": "Administration",
+      "permissions": [
+        "all"
+      ],
+      "userId": 201,
+      "active": true,
+      "createdAt": "2025-11-04T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Ravi Teja",
+      "email": "billing@hms.com",
+      "phone": "+91 40 2345 1010",
+      "designation": "Billing Manager",
+      "department": "Accounts & Billing",
+      "permissions": [
+        "billing",
+        "patients"
+      ],
+      "userId": 202,
+      "active": true,
+      "createdAt": "2025-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Sunita Rao",
+      "email": "reception@hms.com",
+      "phone": "+91 40 2345 1020",
+      "designation": "Front Desk Executive",
+      "department": "Reception",
+      "permissions": [
+        "appointments",
+        "patients",
+        "admissions"
+      ],
+      "userId": 203,
+      "active": true,
+      "createdAt": "2025-12-14T09:00:00.000Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "token": "2ea49a3fe3e8e002de613a24a19803a21b54ef598b00a8be7a4a930c7b1050dd",
+      "userId": 1,
+      "expiresAt": "2026-12-16T06:06:26.073Z",
+      "createdAt": "2026-12-09T06:06:26.074Z"
+    },
+    {
+      "id": 2,
+      "token": "d9dc46874c5eaee42e0703f361ccf2b91d7b7b39c4f3f7aeedfa9f93551db8b6",
+      "userId": 2,
+      "expiresAt": "2026-12-16T06:06:26.203Z",
+      "createdAt": "2026-12-09T06:06:26.204Z"
+    },
+    {
+      "id": 3,
+      "token": "56136d3ca7d4b12a416187c8311c71c7c6bdff6df7218b42e495b7036470ad40",
+      "userId": 110,
+      "expiresAt": "2026-12-16T06:06:26.352Z",
+      "createdAt": "2026-12-09T06:06:26.352Z"
+    },
+    {
+      "id": 4,
+      "token": "d2bf9d7d5d346a4deed2703b6989c8fbfc1ad8760fe1746b39b7583c14a0d07d",
+      "userId": 102,
+      "expiresAt": "2026-12-16T06:06:26.482Z",
+      "createdAt": "2026-12-09T06:06:26.482Z"
+    },
+    {
+      "id": 5,
+      "token": "4c51aafdb117fe0ede33722ab2c1d3f0a74250d3ad12da77072d3124fff31f27",
+      "userId": 105,
+      "expiresAt": "2026-12-16T06:06:26.631Z",
+      "createdAt": "2026-12-09T06:06:26.631Z"
+    },
+    {
+      "id": 6,
+      "token": "1cdb91bdef11c1129c11326bbacfdb37deb6f76aec9deb39d86911b96028cd3c",
+      "userId": 201,
+      "expiresAt": "2026-12-16T06:06:26.749Z",
+      "createdAt": "2026-12-09T06:06:26.749Z"
+    },
+    {
+      "id": 7,
+      "token": "69399141a686c89b78fea8860815a3fc71abd78f472d812e24f343236ad4b59b",
+      "userId": 202,
+      "expiresAt": "2026-12-16T06:06:26.877Z",
+      "createdAt": "2026-12-09T06:06:26.877Z"
+    },
+    {
+      "id": 8,
+      "token": "e4a2ec9930513d796e8ac92dc318187d3e2b510c71aeb138e6a984fdbec87462",
+      "userId": 203,
+      "expiresAt": "2026-12-16T06:06:27.006Z",
+      "createdAt": "2026-12-09T06:06:27.006Z"
+    },
+    {
+      "id": 9,
+      "token": "90aa00bdcbbdfc9ddbcaaa7c9569553b86eb2cd03e78d80b16be6f11abe7704d",
+      "userId": 201,
+      "expiresAt": "2026-12-16T06:06:27.144Z",
+      "createdAt": "2026-12-09T06:06:27.144Z"
+    },
+    {
+      "id": 10,
+      "token": "b898e18a174319c443fde6824fef9a71cd7b1db62f0e4678e348fe810d0eb66e",
+      "userId": 1,
+      "expiresAt": "2026-12-16T06:06:27.280Z",
+      "createdAt": "2026-12-09T06:06:27.281Z"
+    },
+    {
+      "id": 11,
+      "token": "bd635c9008457b842371416b8df6756eb8e9ede5d205174640537cfebdea0b61",
+      "userId": 1,
+      "expiresAt": "2026-12-16T06:24:30.730Z",
+      "createdAt": "2026-12-09T06:24:30.730Z"
+    },
+    {
+      "id": 12,
+      "token": "12dccd3f90be4654f590720a4b77261f726ba79105e9c16f22018f701d773a64",
+      "userId": 1,
+      "expiresAt": "2026-12-16T06:24:43.703Z",
+      "createdAt": "2026-12-09T06:24:43.703Z"
+    },
+    {
+      "id": 13,
+      "token": "f76dda20ef8aea4c9e96bb28bd9375fc6ba01238524399ac3763aba02a502693",
+      "userId": 201,
+      "expiresAt": "2026-12-16T10:34:16.251Z",
+      "createdAt": "2026-12-09T10:34:16.251Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": 1,
+      "firstName": "Rohan",
+      "lastName": "Patel",
+      "email": "patient@hms.com",
+      "phone": "+91 98765 43210",
+      "dob": "1990-05-14",
+      "gender": "male",
+      "bloodGroup": "B+",
+      "address": {
+        "line1": "12, Banjara Hills Road No. 3",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500034"
+      },
+      "allergies": [
+        "Penicillin"
+      ],
+      "chronicConditions": [
+        "Hypertension"
+      ],
+      "emergencyContact": {
+        "name": "Neha Patel",
+        "relation": "Spouse",
+        "phone": "+91 98765 43211"
+      },
+      "insurance": {
+        "provider": "Star Health",
+        "policyNumber": "SH-2290-7781",
+        "validTill": "2027-10-05",
+        "coveragePercent": 30
+      },
+      "mrn": "MRN-100001",
+      "userId": 1,
+      "createdAt": "2026-05-23T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "firstName": "Aisha",
+      "lastName": "Khan",
+      "email": "aisha.khan@example.com",
+      "phone": "+91 91234 56780",
+      "dob": "1985-11-02",
+      "gender": "female",
+      "bloodGroup": "O+",
+      "address": {
+        "line1": "45, Jubilee Hills",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500033"
+      },
+      "allergies": [],
+      "chronicConditions": [
+        "Type 2 Diabetes"
+      ],
+      "emergencyContact": {
+        "name": "Salim Khan",
+        "relation": "Brother",
+        "phone": "+91 91234 56781"
+      },
+      "insurance": {
+        "provider": "HDFC ERGO",
+        "policyNumber": "HE-5512-0093",
+        "validTill": "2027-04-08",
+        "coveragePercent": 40
+      },
+      "mrn": "MRN-100002",
+      "userId": 2,
+      "createdAt": "2026-06-07T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "firstName": "Suresh",
+      "lastName": "Kumar",
+      "email": "suresh.kumar@example.com",
+      "phone": "+91 99887 76655",
+      "dob": "1958-02-20",
+      "gender": "male",
+      "bloodGroup": "A+",
+      "address": {
+        "line1": "8, Gandhi Nagar",
+        "city": "Secunderabad",
+        "state": "Telangana",
+        "zip": "500003"
+      },
+      "allergies": [
+        "Sulfa drugs",
+        "Peanuts"
+      ],
+      "chronicConditions": [
+        "Coronary Artery Disease",
+        "Hypertension"
+      ],
+      "emergencyContact": {
+        "name": "Ramesh Kumar",
+        "relation": "Son",
+        "phone": "+91 99887 76656"
+      },
+      "insurance": null,
+      "mrn": "MRN-100003",
+      "userId": 3,
+      "createdAt": "2026-06-22T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "firstName": "Divya",
+      "lastName": "Menon",
+      "email": "divya.menon@example.com",
+      "phone": "+91 90000 11122",
+      "dob": "1996-08-09",
+      "gender": "female",
+      "bloodGroup": "AB+",
+      "address": {
+        "line1": "22, Madhapur",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500081"
+      },
+      "allergies": [],
+      "chronicConditions": [],
+      "emergencyContact": {
+        "name": "Anil Menon",
+        "relation": "Father",
+        "phone": "+91 90000 11123"
+      },
+      "insurance": {
+        "provider": "ICICI Lombard",
+        "policyNumber": "IL-7781-2231",
+        "validTill": "2028-04-22",
+        "coveragePercent": 50
+      },
+      "mrn": "MRN-100004",
+      "userId": 4,
+      "createdAt": "2026-07-07T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "firstName": "Aarav",
+      "lastName": "Joshi",
+      "email": "aarav.joshi@example.com",
+      "phone": "+91 95555 44433",
+      "dob": "2018-03-25",
+      "gender": "male",
+      "bloodGroup": "O-",
+      "address": {
+        "line1": "3, Kondapur",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500084"
+      },
+      "allergies": [
+        "Dust mites"
+      ],
+      "chronicConditions": [
+        "Asthma"
+      ],
+      "emergencyContact": {
+        "name": "Pooja Joshi",
+        "relation": "Mother",
+        "phone": "+91 95555 44434"
+      },
+      "insurance": null,
+      "mrn": "MRN-100005",
+      "userId": 5,
+      "createdAt": "2026-07-22T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "firstName": "Fatima",
+      "lastName": "Shaikh",
+      "email": "fatima.shaikh@example.com",
+      "phone": "+91 93333 22211",
+      "dob": "1972-12-12",
+      "gender": "female",
+      "bloodGroup": "B-",
+      "address": {
+        "line1": "67, Tolichowki",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "zip": "500008"
+      },
+      "allergies": [
+        "Latex"
+      ],
+      "chronicConditions": [
+        "Osteoarthritis"
+      ],
+      "emergencyContact": {
+        "name": "Yusuf Shaikh",
+        "relation": "Husband",
+        "phone": "+91 93333 22212"
+      },
+      "insurance": {
+        "provider": "Star Health",
+        "policyNumber": "SH-1102-4456",
+        "validTill": "2027-02-07",
+        "coveragePercent": 30
+      },
+      "mrn": "MRN-100006",
+      "userId": 6,
+      "createdAt": "2026-08-06T09:00:00.000Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "Cardiology",
+      "icon": "heart-pulse",
+      "floor": 3,
+      "phone": "+91 40 2345 1001",
+      "description": "Diagnosis and treatment of heart and blood vessel disorders, including ECG, echo and cardiac rehabilitation."
+    },
+    {
+      "id": 2,
+      "name": "Neurology",
+      "icon": "brain",
+      "floor": 4,
+      "phone": "+91 40 2345 1002",
+      "description": "Care for disorders of the brain, spinal cord and nerves such as migraine, epilepsy and stroke."
+    },
+    {
+      "id": 3,
+      "name": "Orthopedics",
+      "icon": "bone",
+      "floor": 2,
+      "phone": "+91 40 2345 1003",
+      "description": "Bone, joint and muscle care: fractures, sports injuries, joint replacement and physiotherapy."
+    },
+    {
+      "id": 4,
+      "name": "Pediatrics",
+      "icon": "baby",
+      "floor": 1,
+      "phone": "+91 40 2345 1004",
+      "description": "Complete healthcare for infants, children and adolescents including vaccinations."
+    },
+    {
+      "id": 5,
+      "name": "Dermatology",
+      "icon": "scan-face",
+      "floor": 2,
+      "phone": "+91 40 2345 1005",
+      "description": "Skin, hair and nail conditions, allergies and cosmetic dermatology."
+    },
+    {
+      "id": 6,
+      "name": "General Medicine",
+      "icon": "stethoscope",
+      "floor": 1,
+      "phone": "+91 40 2345 1006",
+      "description": "Primary care, preventive health check-ups and management of common illnesses."
+    },
+    {
+      "id": 7,
+      "name": "Gynecology",
+      "icon": "flower",
+      "floor": 3,
+      "phone": "+91 40 2345 1007",
+      "description": "Women's health, pregnancy care, fertility and gynecological procedures."
+    },
+    {
+      "id": 8,
+      "name": "ENT",
+      "icon": "ear",
+      "floor": 2,
+      "phone": "+91 40 2345 1008",
+      "description": "Ear, nose and throat disorders, hearing tests and sinus treatment."
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Arjun Mehta",
+      "gender": "male",
+      "departmentId": 1,
+      "specialization": "Interventional Cardiologist",
+      "qualification": "MBBS, MD, DM (Cardiology)",
+      "experienceYears": 15,
+      "fee": 800,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "room": "301",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "09:00",
+        "end": "17:00",
+        "slotMinutes": 30
+      },
+      "userId": 102,
+      "rating": 4.7,
+      "reviewCount": 67,
+      "available": true,
+      "bio": "Dr. Arjun Mehta is a interventional cardiologist with 15 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "arjun.mehta@hms.com",
+      "phone": "+91 40 2345 1107",
+      "updatedAt": "2026-12-09T10:01:17.062Z"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Priya Sharma",
+      "gender": "female",
+      "departmentId": 1,
+      "specialization": "Cardiac Electrophysiologist",
+      "qualification": "MBBS, MD, DNB (Cardiology)",
+      "experienceYears": 11,
+      "fee": 750,
+      "languages": [
+        "English",
+        "Hindi",
+        "Punjabi"
+      ],
+      "room": "302",
+      "schedule": {
+        "days": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "start": "10:00",
+        "end": "16:00",
+        "slotMinutes": 30
+      },
+      "userId": 103,
+      "rating": 4.5,
+      "reviewCount": 53,
+      "available": true,
+      "bio": "Dr. Priya Sharma is a cardiac electrophysiologist with 11 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "priya.sharma@hms.com",
+      "phone": "+91 40 2345 1114",
+      "updatedAt": "2026-12-09T10:01:24.785Z"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Rahul Verma",
+      "gender": "male",
+      "departmentId": 2,
+      "specialization": "Neurologist",
+      "qualification": "MBBS, MD, DM (Neurology)",
+      "experienceYears": 12,
+      "fee": 900,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "room": "401",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "09:00",
+        "end": "15:00",
+        "slotMinutes": 30
+      },
+      "userId": 104,
+      "rating": 4.3,
+      "reviewCount": 56,
+      "available": true,
+      "bio": "Dr. Rahul Verma is a neurologist with 12 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "rahul.verma@hms.com",
+      "phone": "+91 40 2345 1121"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Kavya Reddy",
+      "gender": "female",
+      "departmentId": 2,
+      "specialization": "Pediatric Neurologist",
+      "qualification": "MBBS, MD (Pediatrics), DM",
+      "experienceYears": 9,
+      "fee": 850,
+      "languages": [
+        "English",
+        "Telugu",
+        "Hindi"
+      ],
+      "room": "402",
+      "schedule": {
+        "days": [
+          2,
+          4,
+          6
+        ],
+        "start": "10:00",
+        "end": "17:00",
+        "slotMinutes": 30
+      },
+      "userId": 105,
+      "rating": 4.1,
+      "reviewCount": 47,
+      "available": true,
+      "bio": "Dr. Kavya Reddy is a pediatric neurologist with 9 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "kavya.reddy@hms.com",
+      "phone": "+91 40 2345 1128"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Vikram Singh",
+      "gender": "male",
+      "departmentId": 3,
+      "specialization": "Joint Replacement Surgeon",
+      "qualification": "MBBS, MS (Ortho)",
+      "experienceYears": 18,
+      "fee": 700,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "room": "201",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "09:00",
+        "end": "17:00",
+        "slotMinutes": 20
+      },
+      "userId": 106,
+      "rating": 4.8,
+      "reviewCount": 74,
+      "available": true,
+      "bio": "Dr. Vikram Singh is a joint replacement surgeon with 18 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "vikram.singh@hms.com",
+      "phone": "+91 40 2345 1135",
+      "updatedAt": "2026-12-09T10:01:27.525Z"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Ananya Iyer",
+      "gender": "female",
+      "departmentId": 3,
+      "specialization": "Sports Medicine Specialist",
+      "qualification": "MBBS, MS (Ortho), Fellowship Sports Med",
+      "experienceYears": 8,
+      "fee": 650,
+      "languages": [
+        "English",
+        "Tamil"
+      ],
+      "room": "202",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "11:00",
+        "end": "18:00",
+        "slotMinutes": 30
+      },
+      "userId": 107,
+      "rating": 4.6,
+      "reviewCount": 44,
+      "available": true,
+      "bio": "Dr. Ananya Iyer is a sports medicine specialist with 8 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "ananya.iyer@hms.com",
+      "phone": "+91 40 2345 1142"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Sneha Kapoor",
+      "gender": "female",
+      "departmentId": 4,
+      "specialization": "Pediatrician",
+      "qualification": "MBBS, MD (Pediatrics)",
+      "experienceYears": 10,
+      "fee": 600,
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "room": "101",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "09:00",
+        "end": "14:00",
+        "slotMinutes": 15
+      },
+      "userId": 108,
+      "rating": 4.4,
+      "reviewCount": 51,
+      "available": true,
+      "bio": "Dr. Sneha Kapoor is a pediatrician with 10 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "sneha.kapoor@hms.com",
+      "phone": "+91 40 2345 1149"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Karthik Rao",
+      "gender": "male",
+      "departmentId": 5,
+      "specialization": "Dermatologist & Cosmetologist",
+      "qualification": "MBBS, MD (Dermatology)",
+      "experienceYears": 7,
+      "fee": 600,
+      "languages": [
+        "English",
+        "Telugu",
+        "Kannada"
+      ],
+      "room": "205",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "10:00",
+        "end": "18:00",
+        "slotMinutes": 20
+      },
+      "userId": 109,
+      "rating": 4.2,
+      "reviewCount": 42,
+      "available": true,
+      "bio": "Dr. Karthik Rao is a dermatologist & cosmetologist with 7 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "karthik.rao@hms.com",
+      "phone": "+91 40 2345 1156",
+      "updatedAt": "2026-12-12T10:10:36.600Z"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Meera Nair",
+      "gender": "female",
+      "departmentId": 6,
+      "specialization": "Internal Medicine",
+      "qualification": "MBBS, MD (General Medicine)",
+      "experienceYears": 14,
+      "fee": 500,
+      "languages": [
+        "English",
+        "Malayalam",
+        "Hindi"
+      ],
+      "room": "105",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "08:00",
+        "end": "16:00",
+        "slotMinutes": 15
+      },
+      "userId": 110,
+      "rating": 4,
+      "reviewCount": 64,
+      "available": true,
+      "bio": "Dr. Meera Nair is a internal medicine with 14 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "doctor@hms.com",
+      "phone": "+91 40 2345 1163",
+      "updatedAt": "2026-12-09T10:01:30.217Z"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Sanjay Gupta",
+      "gender": "male",
+      "departmentId": 6,
+      "specialization": "Family Physician",
+      "qualification": "MBBS, DNB (Family Medicine)",
+      "experienceYears": 20,
+      "fee": 450,
+      "languages": [
+        "English",
+        "Hindi",
+        "Bengali"
+      ],
+      "room": "106",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "12:00",
+        "end": "20:00",
+        "slotMinutes": 15
+      },
+      "userId": 111,
+      "rating": 4.7,
+      "reviewCount": 80,
+      "available": true,
+      "bio": "Dr. Sanjay Gupta is a family physician with 20 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "sanjay.gupta@hms.com",
+      "phone": "+91 40 2345 1170"
+    },
+    {
+      "id": 11,
+      "name": "Dr. Lakshmi Menon",
+      "gender": "female",
+      "departmentId": 7,
+      "specialization": "Obstetrician & Gynecologist",
+      "qualification": "MBBS, MS (OBG)",
+      "experienceYears": 16,
+      "fee": 750,
+      "languages": [
+        "English",
+        "Malayalam",
+        "Tamil"
+      ],
+      "room": "305",
+      "schedule": {
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "start": "09:00",
+        "end": "15:00",
+        "slotMinutes": 20
+      },
+      "userId": 112,
+      "rating": 4.5,
+      "reviewCount": 68,
+      "available": true,
+      "bio": "Dr. Lakshmi Menon is a obstetrician & gynecologist with 16 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "lakshmi.menon@hms.com",
+      "phone": "+91 40 2345 1177"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Imran Khan",
+      "gender": "male",
+      "departmentId": 8,
+      "specialization": "ENT Surgeon",
+      "qualification": "MBBS, MS (ENT)",
+      "experienceYears": 13,
+      "fee": 600,
+      "languages": [
+        "English",
+        "Hindi",
+        "Urdu"
+      ],
+      "room": "210",
+      "schedule": {
+        "days": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "start": "10:00",
+        "end": "17:00",
+        "slotMinutes": 20
+      },
+      "userId": 113,
+      "rating": 4.3,
+      "reviewCount": 59,
+      "available": true,
+      "bio": "Dr. Imran Khan is a ent surgeon with 13 years of clinical experience, known for a patient-first approach and evidence-based care.",
+      "email": "imran.khan@hms.com",
+      "phone": "+91 40 2345 1184"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "departmentId": 1,
+      "date": "2026-10-10",
+      "time": "10:00",
+      "type": "in-person",
+      "reason": "Chest discomfort during exercise",
+      "status": "completed",
+      "invoiceId": 1,
+      "cancelReason": null,
+      "tokenNumber": 1,
+      "createdAt": "2026-10-07T09:00:00.000Z",
+      "updatedAt": "2026-10-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 9,
+      "departmentId": 6,
+      "date": "2026-11-14",
+      "time": "09:30",
+      "type": "in-person",
+      "reason": "Fever and body ache for 3 days",
+      "status": "completed",
+      "invoiceId": 2,
+      "cancelReason": null,
+      "tokenNumber": 2,
+      "createdAt": "2026-11-11T09:00:00.000Z",
+      "updatedAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 8,
+      "departmentId": 5,
+      "date": "2026-11-29",
+      "time": "11:00",
+      "type": "video",
+      "reason": "Skin rash on forearm",
+      "status": "completed",
+      "invoiceId": 3,
+      "cancelReason": null,
+      "tokenNumber": 3,
+      "createdAt": "2026-11-26T09:00:00.000Z",
+      "updatedAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientId": 1,
+      "doctorId": 1,
+      "departmentId": 1,
+      "date": "2026-12-14",
+      "time": "10:30",
+      "type": "in-person",
+      "reason": "Follow-up: blood pressure review",
+      "status": "confirmed",
+      "invoiceId": 4,
+      "cancelReason": null,
+      "tokenNumber": 4,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "patientId": 1,
+      "doctorId": 3,
+      "departmentId": 2,
+      "date": "2026-12-17",
+      "time": "11:00",
+      "type": "video",
+      "reason": "Recurring headaches",
+      "status": "pending",
+      "invoiceId": 5,
+      "cancelReason": null,
+      "tokenNumber": 5,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "patientId": 1,
+      "doctorId": 5,
+      "departmentId": 3,
+      "date": "2026-10-30",
+      "time": "15:00",
+      "type": "in-person",
+      "reason": "Knee pain while climbing stairs",
+      "status": "cancelled",
+      "invoiceId": null,
+      "cancelReason": "Personal emergency, will reschedule",
+      "tokenNumber": 6,
+      "createdAt": "2026-10-27T09:00:00.000Z",
+      "updatedAt": "2026-10-30T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "patientId": 2,
+      "doctorId": 9,
+      "departmentId": 6,
+      "date": "2026-11-09",
+      "time": "10:00",
+      "type": "in-person",
+      "reason": "Diabetes routine check-up",
+      "status": "completed",
+      "invoiceId": 6,
+      "cancelReason": null,
+      "tokenNumber": 7,
+      "createdAt": "2026-11-06T09:00:00.000Z",
+      "updatedAt": "2026-11-09T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "patientId": 2,
+      "doctorId": 11,
+      "departmentId": 7,
+      "date": "2026-12-11",
+      "time": "09:20",
+      "type": "in-person",
+      "reason": "Annual gynecology check-up",
+      "status": "confirmed",
+      "invoiceId": 7,
+      "cancelReason": null,
+      "tokenNumber": 8,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "patientId": 3,
+      "doctorId": 1,
+      "departmentId": 1,
+      "date": "2026-11-24",
+      "time": "11:30",
+      "type": "in-person",
+      "reason": "Breathlessness on exertion",
+      "status": "completed",
+      "invoiceId": 8,
+      "cancelReason": null,
+      "tokenNumber": 9,
+      "createdAt": "2026-11-21T09:00:00.000Z",
+      "updatedAt": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "patientId": 3,
+      "doctorId": 1,
+      "departmentId": 1,
+      "date": "2026-12-09",
+      "time": "12:00",
+      "type": "in-person",
+      "reason": "Post-angioplasty review",
+      "status": "confirmed",
+      "invoiceId": 9,
+      "cancelReason": null,
+      "tokenNumber": 10,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "patientId": 4,
+      "doctorId": 8,
+      "departmentId": 5,
+      "date": "2026-12-10",
+      "time": "14:00",
+      "type": "video",
+      "reason": "Acne treatment consultation",
+      "status": "confirmed",
+      "invoiceId": 10,
+      "cancelReason": null,
+      "tokenNumber": 11,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "patientId": 4,
+      "doctorId": 9,
+      "departmentId": 6,
+      "date": "2026-12-09",
+      "time": "10:15",
+      "type": "in-person",
+      "reason": "General health check-up",
+      "status": "no-show",
+      "invoiceId": 11,
+      "cancelReason": null,
+      "tokenNumber": 12,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T06:27:10.410Z"
+    },
+    {
+      "id": 13,
+      "patientId": 5,
+      "doctorId": 7,
+      "departmentId": 4,
+      "date": "2026-12-04",
+      "time": "09:45",
+      "type": "in-person",
+      "reason": "Wheezing and cough at night",
+      "status": "completed",
+      "invoiceId": 12,
+      "cancelReason": null,
+      "tokenNumber": 13,
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "updatedAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "patientId": 5,
+      "doctorId": 7,
+      "departmentId": 4,
+      "date": "2026-12-21",
+      "time": "10:00",
+      "type": "in-person",
+      "reason": "Asthma follow-up",
+      "status": "pending",
+      "invoiceId": 13,
+      "cancelReason": null,
+      "tokenNumber": 14,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "patientId": 6,
+      "doctorId": 5,
+      "departmentId": 3,
+      "date": "2026-11-19",
+      "time": "09:40",
+      "type": "in-person",
+      "reason": "Knee joint pain",
+      "status": "completed",
+      "invoiceId": 14,
+      "cancelReason": null,
+      "tokenNumber": 15,
+      "createdAt": "2026-11-16T09:00:00.000Z",
+      "updatedAt": "2026-11-19T09:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "patientId": 6,
+      "doctorId": 9,
+      "departmentId": 6,
+      "date": "2026-12-09",
+      "time": "11:00",
+      "type": "in-person",
+      "reason": "Fatigue and weakness",
+      "status": "checked-in",
+      "invoiceId": 15,
+      "cancelReason": null,
+      "tokenNumber": 16,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T06:27:27.341Z"
+    },
+    {
+      "id": 17,
+      "patientId": 2,
+      "doctorId": 9,
+      "departmentId": 6,
+      "date": "2026-12-09",
+      "time": "14:30",
+      "type": "video",
+      "reason": "Review sugar levels",
+      "status": "no-show",
+      "invoiceId": 16,
+      "cancelReason": null,
+      "tokenNumber": 17,
+      "createdAt": "2026-12-06T09:00:00.000Z",
+      "updatedAt": "2026-12-09T06:27:39.526Z"
+    },
+    {
+      "id": 18,
+      "patientId": 1,
+      "doctorId": 5,
+      "departmentId": 3,
+      "date": "2026-12-10",
+      "time": "12:00",
+      "type": "in-person",
+      "reason": "issue",
+      "symptoms": [
+        "headache"
+      ],
+      "status": "confirmed",
+      "invoiceId": 18,
+      "cancelReason": null,
+      "tokenNumber": 1,
+      "bookedBy": "patient",
+      "createdAt": "2026-12-09T06:33:20.488Z",
+      "updatedAt": "2026-12-09T06:34:22.586Z"
+    }
+  ],
+  "medicalRecords": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "appointmentId": 1,
+      "date": "2026-10-10",
+      "diagnosis": "Stable angina",
+      "symptoms": [
+        "Chest tightness",
+        "Shortness of breath on exertion"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "128/84",
+        "pulse": 76,
+        "temperature": 98.4,
+        "weight": 74,
+        "height": 176,
+        "spo2": 98
+      },
+      "followUpDate": "2026-11-09",
+      "createdAt": "2026-10-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 9,
+      "appointmentId": 2,
+      "date": "2026-11-14",
+      "diagnosis": "Acute viral fever",
+      "symptoms": [
+        "Fever 101°F",
+        "Myalgia",
+        "Fatigue"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "136/88",
+        "pulse": 82,
+        "temperature": 101.2,
+        "weight": 68,
+        "height": 162,
+        "spo2": 97
+      },
+      "followUpDate": "2026-12-14",
+      "createdAt": "2026-11-14T09:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 8,
+      "appointmentId": 3,
+      "date": "2026-11-29",
+      "diagnosis": "Contact dermatitis",
+      "symptoms": [
+        "Itchy red rash",
+        "Mild swelling"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "118/76",
+        "pulse": 72,
+        "temperature": 98.6,
+        "weight": 81,
+        "height": 170,
+        "spo2": 96
+      },
+      "followUpDate": "2026-12-29",
+      "createdAt": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientId": 2,
+      "doctorId": 9,
+      "appointmentId": 7,
+      "date": "2026-11-09",
+      "diagnosis": "Type 2 diabetes mellitus - suboptimal control",
+      "symptoms": [
+        "Increased thirst",
+        "Fatigue"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "136/88",
+        "pulse": 82,
+        "temperature": 101.2,
+        "weight": 68,
+        "height": 162,
+        "spo2": 97
+      },
+      "followUpDate": "2026-12-09",
+      "createdAt": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "patientId": 3,
+      "doctorId": 1,
+      "appointmentId": 9,
+      "date": "2026-11-24",
+      "diagnosis": "Coronary artery disease - post PTCA follow-up",
+      "symptoms": [
+        "Dyspnea on exertion"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "142/90",
+        "pulse": 88,
+        "temperature": 98.2,
+        "weight": 58,
+        "height": 158,
+        "spo2": 99
+      },
+      "followUpDate": "2026-12-24",
+      "createdAt": "2026-11-24T11:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "patientId": 5,
+      "doctorId": 7,
+      "appointmentId": 13,
+      "date": "2026-12-04",
+      "diagnosis": "Mild persistent asthma",
+      "symptoms": [
+        "Nocturnal cough",
+        "Wheezing"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "118/76",
+        "pulse": 72,
+        "temperature": 98.6,
+        "weight": 81,
+        "height": 170,
+        "spo2": 96
+      },
+      "followUpDate": "2027-01-03",
+      "createdAt": "2026-12-04T09:45:00.000Z"
+    },
+    {
+      "id": 7,
+      "patientId": 6,
+      "doctorId": 5,
+      "appointmentId": 15,
+      "date": "2026-11-19",
+      "diagnosis": "Osteoarthritis of right knee (Grade II)",
+      "symptoms": [
+        "Knee pain",
+        "Morning stiffness"
+      ],
+      "notes": "Patient counselled about condition, diet and lifestyle modifications. Advised to follow up if symptoms worsen.",
+      "vitals": {
+        "bloodPressure": "110/70",
+        "pulse": 96,
+        "temperature": 99.1,
+        "weight": 22,
+        "height": 118,
+        "spo2": 97
+      },
+      "followUpDate": "2026-12-19",
+      "createdAt": "2026-11-19T09:40:00.000Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "appointmentId": 1,
+      "recordId": 1,
+      "date": "2026-10-10",
+      "medications": [
+        {
+          "name": "Aspirin",
+          "dosage": "75 mg",
+          "frequency": "Once daily (after lunch)",
+          "duration": "90 days",
+          "instructions": "Take after food"
+        },
+        {
+          "name": "Atorvastatin",
+          "dosage": "20 mg",
+          "frequency": "Once daily (bedtime)",
+          "duration": "90 days",
+          "instructions": ""
+        }
+      ],
+      "status": "completed",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-10-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 9,
+      "appointmentId": 2,
+      "recordId": 2,
+      "date": "2026-11-14",
+      "medications": [
+        {
+          "name": "Paracetamol",
+          "dosage": "650 mg",
+          "frequency": "Three times a day",
+          "duration": "5 days",
+          "instructions": "Only if temperature above 100°F"
+        },
+        {
+          "name": "ORS",
+          "dosage": "1 sachet",
+          "frequency": "Twice daily",
+          "duration": "3 days",
+          "instructions": "Dissolve in 1L water"
+        }
+      ],
+      "status": "active",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-11-14T09:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 8,
+      "appointmentId": 3,
+      "recordId": 3,
+      "date": "2026-11-29",
+      "medications": [
+        {
+          "name": "Mometasone cream",
+          "dosage": "0.1%",
+          "frequency": "Twice daily",
+          "duration": "10 days",
+          "instructions": "Apply thin layer on affected area"
+        },
+        {
+          "name": "Cetirizine",
+          "dosage": "10 mg",
+          "frequency": "Once daily (night)",
+          "duration": "7 days",
+          "instructions": "May cause drowsiness"
+        }
+      ],
+      "status": "active",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-11-29T11:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientId": 2,
+      "doctorId": 9,
+      "appointmentId": 7,
+      "recordId": 4,
+      "date": "2026-11-09",
+      "medications": [
+        {
+          "name": "Metformin",
+          "dosage": "500 mg",
+          "frequency": "Twice daily",
+          "duration": "90 days",
+          "instructions": "Take with meals"
+        },
+        {
+          "name": "Glimepiride",
+          "dosage": "1 mg",
+          "frequency": "Once daily (before breakfast)",
+          "duration": "90 days",
+          "instructions": ""
+        }
+      ],
+      "status": "completed",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "patientId": 3,
+      "doctorId": 1,
+      "appointmentId": 9,
+      "recordId": 5,
+      "date": "2026-11-24",
+      "medications": [
+        {
+          "name": "Clopidogrel",
+          "dosage": "75 mg",
+          "frequency": "Once daily",
+          "duration": "180 days",
+          "instructions": "Do not stop without consulting doctor"
+        },
+        {
+          "name": "Metoprolol",
+          "dosage": "25 mg",
+          "frequency": "Twice daily",
+          "duration": "90 days",
+          "instructions": ""
+        }
+      ],
+      "status": "active",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-11-24T11:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "patientId": 5,
+      "doctorId": 7,
+      "appointmentId": 13,
+      "recordId": 6,
+      "date": "2026-12-04",
+      "medications": [
+        {
+          "name": "Budesonide inhaler",
+          "dosage": "100 mcg",
+          "frequency": "Twice daily",
+          "duration": "30 days",
+          "instructions": "Rinse mouth after use"
+        },
+        {
+          "name": "Salbutamol inhaler",
+          "dosage": "100 mcg",
+          "frequency": "As needed",
+          "duration": "30 days",
+          "instructions": "Use during breathlessness"
+        }
+      ],
+      "status": "active",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-12-04T09:45:00.000Z"
+    },
+    {
+      "id": 7,
+      "patientId": 6,
+      "doctorId": 5,
+      "appointmentId": 15,
+      "recordId": 7,
+      "date": "2026-11-19",
+      "medications": [
+        {
+          "name": "Aceclofenac",
+          "dosage": "100 mg",
+          "frequency": "Twice daily",
+          "duration": "10 days",
+          "instructions": "Take after food"
+        },
+        {
+          "name": "Calcium + Vitamin D3",
+          "dosage": "500 mg",
+          "frequency": "Once daily",
+          "duration": "60 days",
+          "instructions": ""
+        }
+      ],
+      "status": "active",
+      "refillStatus": "none",
+      "notes": "Continue medicines as advised. Do not self-medicate.",
+      "createdAt": "2026-11-19T09:40:00.000Z"
+    }
+  ],
+  "labTests": [
+    {
+      "id": 1,
+      "code": "CBC",
+      "name": "Complete Blood Count",
+      "category": "Hematology",
+      "price": 350,
+      "turnaroundHours": 6,
+      "sampleType": "Blood",
+      "preparation": "No fasting required."
+    },
+    {
+      "id": 2,
+      "code": "LFT",
+      "name": "Liver Function Test",
+      "category": "Biochemistry",
+      "price": 650,
+      "turnaroundHours": 12,
+      "sampleType": "Blood",
+      "preparation": "8-10 hours fasting recommended."
+    },
+    {
+      "id": 3,
+      "code": "KFT",
+      "name": "Kidney Function Test",
+      "category": "Biochemistry",
+      "price": 600,
+      "turnaroundHours": 12,
+      "sampleType": "Blood",
+      "preparation": "No fasting required."
+    },
+    {
+      "id": 4,
+      "code": "LIPID",
+      "name": "Lipid Profile",
+      "category": "Biochemistry",
+      "price": 550,
+      "turnaroundHours": 12,
+      "sampleType": "Blood",
+      "preparation": "10-12 hours fasting required."
+    },
+    {
+      "id": 5,
+      "code": "HBA1C",
+      "name": "HbA1c (Glycated Hemoglobin)",
+      "category": "Diabetes",
+      "price": 450,
+      "turnaroundHours": 8,
+      "sampleType": "Blood",
+      "preparation": "No fasting required."
+    },
+    {
+      "id": 6,
+      "code": "FBS",
+      "name": "Fasting Blood Sugar",
+      "category": "Diabetes",
+      "price": 150,
+      "turnaroundHours": 4,
+      "sampleType": "Blood",
+      "preparation": "8 hours fasting required."
+    },
+    {
+      "id": 7,
+      "code": "TFT",
+      "name": "Thyroid Profile (T3, T4, TSH)",
+      "category": "Endocrinology",
+      "price": 700,
+      "turnaroundHours": 24,
+      "sampleType": "Blood",
+      "preparation": "Early morning sample preferred."
+    },
+    {
+      "id": 8,
+      "code": "ECG",
+      "name": "Electrocardiogram",
+      "category": "Cardiology",
+      "price": 300,
+      "turnaroundHours": 1,
+      "sampleType": "N/A",
+      "preparation": "Avoid heavy exercise before the test."
+    },
+    {
+      "id": 9,
+      "code": "XRAY-CH",
+      "name": "X-Ray Chest PA View",
+      "category": "Radiology",
+      "price": 500,
+      "turnaroundHours": 4,
+      "sampleType": "N/A",
+      "preparation": "Remove metal objects."
+    },
+    {
+      "id": 10,
+      "code": "URINE",
+      "name": "Urine Routine & Microscopy",
+      "category": "Pathology",
+      "price": 200,
+      "turnaroundHours": 6,
+      "sampleType": "Urine",
+      "preparation": "First morning midstream sample."
+    },
+    {
+      "id": 11,
+      "code": "VITD",
+      "name": "Vitamin D (25-OH)",
+      "category": "Biochemistry",
+      "price": 1200,
+      "turnaroundHours": 24,
+      "sampleType": "Blood",
+      "preparation": "No fasting required."
+    },
+    {
+      "id": 12,
+      "code": "MRI-BR",
+      "name": "MRI Brain",
+      "category": "Radiology",
+      "price": 6500,
+      "turnaroundHours": 24,
+      "sampleType": "N/A",
+      "preparation": "Inform staff about any implants."
+    }
+  ],
+  "labReports": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "appointmentId": 1,
+      "labTestId": 8,
+      "testName": "Electrocardiogram",
+      "testCode": "ECG",
+      "orderedDate": "2026-10-10",
+      "status": "completed",
+      "resultDate": "2026-10-11",
+      "results": [
+        {
+          "parameter": "Heart Rate",
+          "value": "78",
+          "unit": "bpm",
+          "range": "60 - 100",
+          "flag": "normal"
+        },
+        {
+          "parameter": "Rhythm",
+          "value": "Sinus rhythm",
+          "unit": "",
+          "range": "Sinus rhythm",
+          "flag": "normal"
+        }
+      ],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-10-10T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 1,
+      "appointmentId": 1,
+      "labTestId": 4,
+      "testName": "Lipid Profile",
+      "testCode": "LIPID",
+      "orderedDate": "2026-10-10",
+      "status": "completed",
+      "resultDate": "2026-10-11",
+      "results": [
+        {
+          "parameter": "Total Cholesterol",
+          "value": "232",
+          "unit": "mg/dL",
+          "range": "< 200",
+          "flag": "high"
+        },
+        {
+          "parameter": "HDL Cholesterol",
+          "value": "42",
+          "unit": "mg/dL",
+          "range": "> 40",
+          "flag": "normal"
+        },
+        {
+          "parameter": "LDL Cholesterol",
+          "value": "158",
+          "unit": "mg/dL",
+          "range": "< 100",
+          "flag": "high"
+        },
+        {
+          "parameter": "Triglycerides",
+          "value": "160",
+          "unit": "mg/dL",
+          "range": "< 150",
+          "flag": "high"
+        }
+      ],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-10-10T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 9,
+      "appointmentId": 2,
+      "labTestId": 1,
+      "testName": "Complete Blood Count",
+      "testCode": "CBC",
+      "orderedDate": "2026-11-14",
+      "status": "completed",
+      "resultDate": "2026-11-15",
+      "results": [
+        {
+          "parameter": "Hemoglobin",
+          "value": "13.8",
+          "unit": "g/dL",
+          "range": "13.0 - 17.0",
+          "flag": "normal"
+        },
+        {
+          "parameter": "WBC Count",
+          "value": "11.6",
+          "unit": "x10³/µL",
+          "range": "4.0 - 11.0",
+          "flag": "high"
+        },
+        {
+          "parameter": "Platelet Count",
+          "value": "245",
+          "unit": "x10³/µL",
+          "range": "150 - 410",
+          "flag": "normal"
+        },
+        {
+          "parameter": "RBC Count",
+          "value": "4.9",
+          "unit": "x10⁶/µL",
+          "range": "4.5 - 5.5",
+          "flag": "normal"
+        }
+      ],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-11-14T09:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientId": 2,
+      "doctorId": 9,
+      "appointmentId": 7,
+      "labTestId": 5,
+      "testName": "HbA1c (Glycated Hemoglobin)",
+      "testCode": "HBA1C",
+      "orderedDate": "2026-11-09",
+      "status": "completed",
+      "resultDate": "2026-11-10",
+      "results": [
+        {
+          "parameter": "HbA1c",
+          "value": "7.4",
+          "unit": "%",
+          "range": "4.0 - 5.6",
+          "flag": "high"
+        },
+        {
+          "parameter": "Estimated Avg Glucose",
+          "value": "166",
+          "unit": "mg/dL",
+          "range": "68 - 114",
+          "flag": "high"
+        }
+      ],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-11-09T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "patientId": 3,
+      "doctorId": 1,
+      "appointmentId": 9,
+      "labTestId": 8,
+      "testName": "Electrocardiogram",
+      "testCode": "ECG",
+      "orderedDate": "2026-11-24",
+      "status": "completed",
+      "resultDate": "2026-11-25",
+      "results": [
+        {
+          "parameter": "Heart Rate",
+          "value": "78",
+          "unit": "bpm",
+          "range": "60 - 100",
+          "flag": "normal"
+        },
+        {
+          "parameter": "Rhythm",
+          "value": "Sinus rhythm",
+          "unit": "",
+          "range": "Sinus rhythm",
+          "flag": "normal"
+        }
+      ],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-11-24T11:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "patientId": 6,
+      "doctorId": 5,
+      "appointmentId": 15,
+      "labTestId": 11,
+      "testName": "Vitamin D (25-OH)",
+      "testCode": "VITD",
+      "orderedDate": "2026-11-19",
+      "status": "completed",
+      "resultDate": "2026-11-20",
+      "results": [],
+      "remarks": "Please correlate clinically. Review with consulting doctor.",
+      "createdAt": "2026-11-19T09:40:00.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "invoiceNumber": "INV-2026-00001",
+      "patientId": 1,
+      "appointmentId": 1,
+      "admissionId": null,
+      "date": "2026-10-10",
+      "dueDate": "2026-10-24",
+      "items": [
+        {
+          "description": "Consultation - Dr. Arjun Mehta",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 800
+        },
+        {
+          "description": "Lab Test - Electrocardiogram",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 300
+        },
+        {
+          "description": "Lab Test - Lipid Profile",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 550
+        }
+      ],
+      "subtotal": 1650,
+      "tax": 83,
+      "discount": 0,
+      "insuranceCoverage": 520,
+      "total": 1213,
+      "status": "paid",
+      "paidAt": "2026-10-10T18:00:00.000Z",
+      "createdAt": "2026-10-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "invoiceNumber": "INV-2026-00002",
+      "patientId": 1,
+      "appointmentId": 2,
+      "admissionId": null,
+      "date": "2026-11-14",
+      "dueDate": "2026-11-28",
+      "items": [
+        {
+          "description": "Consultation - Dr. Meera Nair",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 500
+        },
+        {
+          "description": "Lab Test - Complete Blood Count",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 350
+        }
+      ],
+      "subtotal": 850,
+      "tax": 43,
+      "discount": 0,
+      "insuranceCoverage": 268,
+      "total": 625,
+      "status": "paid",
+      "paidAt": "2026-11-14T18:00:00.000Z",
+      "createdAt": "2026-11-14T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "invoiceNumber": "INV-2026-00003",
+      "patientId": 1,
+      "appointmentId": 3,
+      "admissionId": null,
+      "date": "2026-11-29",
+      "dueDate": "2026-12-13",
+      "items": [
+        {
+          "description": "Consultation - Dr. Karthik Rao",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 600
+        }
+      ],
+      "subtotal": 600,
+      "tax": 30,
+      "discount": 0,
+      "insuranceCoverage": 189,
+      "total": 441,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "invoiceNumber": "INV-2026-00004",
+      "patientId": 1,
+      "appointmentId": 4,
+      "admissionId": null,
+      "date": "2026-12-14",
+      "dueDate": "2026-12-28",
+      "items": [
+        {
+          "description": "Consultation - Dr. Arjun Mehta",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 800
+        }
+      ],
+      "subtotal": 800,
+      "tax": 40,
+      "discount": 0,
+      "insuranceCoverage": 252,
+      "total": 588,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-14T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "invoiceNumber": "INV-2026-00005",
+      "patientId": 1,
+      "appointmentId": 5,
+      "admissionId": null,
+      "date": "2026-12-17",
+      "dueDate": "2026-12-31",
+      "items": [
+        {
+          "description": "Consultation - Dr. Rahul Verma",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 900
+        }
+      ],
+      "subtotal": 900,
+      "tax": 45,
+      "discount": 0,
+      "insuranceCoverage": 284,
+      "total": 661,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-17T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "invoiceNumber": "INV-2026-00006",
+      "patientId": 2,
+      "appointmentId": 7,
+      "admissionId": null,
+      "date": "2026-11-09",
+      "dueDate": "2026-11-23",
+      "items": [
+        {
+          "description": "Consultation - Dr. Meera Nair",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 500
+        },
+        {
+          "description": "Lab Test - HbA1c (Glycated Hemoglobin)",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 450
+        }
+      ],
+      "subtotal": 950,
+      "tax": 48,
+      "discount": 0,
+      "insuranceCoverage": 399,
+      "total": 599,
+      "status": "paid",
+      "paidAt": "2026-11-09T18:00:00.000Z",
+      "createdAt": "2026-11-09T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "invoiceNumber": "INV-2026-00007",
+      "patientId": 2,
+      "appointmentId": 8,
+      "admissionId": null,
+      "date": "2026-12-11",
+      "dueDate": "2026-12-25",
+      "items": [
+        {
+          "description": "Consultation - Dr. Lakshmi Menon",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 750
+        }
+      ],
+      "subtotal": 750,
+      "tax": 38,
+      "discount": 0,
+      "insuranceCoverage": 315,
+      "total": 473,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "invoiceNumber": "INV-2026-00008",
+      "patientId": 3,
+      "appointmentId": 9,
+      "admissionId": null,
+      "date": "2026-11-24",
+      "dueDate": "2026-12-08",
+      "items": [
+        {
+          "description": "Consultation - Dr. Arjun Mehta",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 800
+        },
+        {
+          "description": "Lab Test - Electrocardiogram",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 300
+        }
+      ],
+      "subtotal": 1100,
+      "tax": 55,
+      "discount": 0,
+      "insuranceCoverage": 0,
+      "total": 1155,
+      "status": "paid",
+      "paidAt": "2026-11-24T18:00:00.000Z",
+      "createdAt": "2026-11-24T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "invoiceNumber": "INV-2026-00009",
+      "patientId": 3,
+      "appointmentId": 10,
+      "admissionId": null,
+      "date": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "items": [
+        {
+          "description": "Consultation - Dr. Arjun Mehta",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 800
+        }
+      ],
+      "subtotal": 800,
+      "tax": 40,
+      "discount": 0,
+      "insuranceCoverage": 0,
+      "total": 840,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "invoiceNumber": "INV-2026-00010",
+      "patientId": 4,
+      "appointmentId": 11,
+      "admissionId": null,
+      "date": "2026-12-10",
+      "dueDate": "2026-12-24",
+      "items": [
+        {
+          "description": "Consultation - Dr. Karthik Rao",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 600
+        }
+      ],
+      "subtotal": 600,
+      "tax": 30,
+      "discount": 0,
+      "insuranceCoverage": 315,
+      "total": 315,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "invoiceNumber": "INV-2026-00011",
+      "patientId": 4,
+      "appointmentId": 12,
+      "admissionId": null,
+      "date": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "items": [
+        {
+          "description": "Consultation - Dr. Meera Nair",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 500
+        }
+      ],
+      "subtotal": 500,
+      "tax": 25,
+      "discount": 0,
+      "insuranceCoverage": 263,
+      "total": 262,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "invoiceNumber": "INV-2026-00012",
+      "patientId": 5,
+      "appointmentId": 13,
+      "admissionId": null,
+      "date": "2026-12-04",
+      "dueDate": "2026-12-18",
+      "items": [
+        {
+          "description": "Consultation - Dr. Sneha Kapoor",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 600
+        }
+      ],
+      "subtotal": 600,
+      "tax": 30,
+      "discount": 0,
+      "insuranceCoverage": 0,
+      "total": 630,
+      "status": "paid",
+      "paidAt": "2026-12-04T18:00:00.000Z",
+      "createdAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "invoiceNumber": "INV-2026-00013",
+      "patientId": 5,
+      "appointmentId": 14,
+      "admissionId": null,
+      "date": "2026-12-21",
+      "dueDate": "2027-01-04",
+      "items": [
+        {
+          "description": "Consultation - Dr. Sneha Kapoor",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 600
+        }
+      ],
+      "subtotal": 600,
+      "tax": 30,
+      "discount": 0,
+      "insuranceCoverage": 0,
+      "total": 630,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-21T09:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "invoiceNumber": "INV-2026-00014",
+      "patientId": 6,
+      "appointmentId": 15,
+      "admissionId": null,
+      "date": "2026-11-19",
+      "dueDate": "2026-12-03",
+      "items": [
+        {
+          "description": "Consultation - Dr. Vikram Singh",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 700
+        },
+        {
+          "description": "Lab Test - Vitamin D (25-OH)",
+          "category": "lab",
+          "quantity": 1,
+          "unitPrice": 1200
+        }
+      ],
+      "subtotal": 1900,
+      "tax": 95,
+      "discount": 0,
+      "insuranceCoverage": 599,
+      "total": 1396,
+      "status": "paid",
+      "paidAt": "2026-11-19T18:00:00.000Z",
+      "createdAt": "2026-11-19T09:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "invoiceNumber": "INV-2026-00015",
+      "patientId": 6,
+      "appointmentId": 16,
+      "admissionId": null,
+      "date": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "items": [
+        {
+          "description": "Consultation - Dr. Meera Nair",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 500
+        }
+      ],
+      "subtotal": 500,
+      "tax": 25,
+      "discount": 0,
+      "insuranceCoverage": 158,
+      "total": 367,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "invoiceNumber": "INV-2026-00016",
+      "patientId": 2,
+      "appointmentId": 17,
+      "admissionId": null,
+      "date": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "items": [
+        {
+          "description": "Consultation - Dr. Meera Nair",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 500
+        }
+      ],
+      "subtotal": 500,
+      "tax": 25,
+      "discount": 0,
+      "insuranceCoverage": 210,
+      "total": 315,
+      "status": "unpaid",
+      "paidAt": null,
+      "createdAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "invoiceNumber": "INV-2026-00017",
+      "patientId": 3,
+      "appointmentId": null,
+      "admissionId": 1,
+      "date": "2026-09-10",
+      "dueDate": "2026-09-24",
+      "items": [
+        {
+          "description": "Room charges - Private (5 days)",
+          "category": "room",
+          "quantity": 5,
+          "unitPrice": 5500
+        },
+        {
+          "description": "Coronary angioplasty procedure",
+          "category": "procedure",
+          "quantity": 1,
+          "unitPrice": 145000
+        },
+        {
+          "description": "Drug-eluting stent",
+          "category": "pharmacy",
+          "quantity": 1,
+          "unitPrice": 30000
+        },
+        {
+          "description": "Nursing & monitoring",
+          "category": "other",
+          "quantity": 5,
+          "unitPrice": 1200
+        }
+      ],
+      "subtotal": 208500,
+      "tax": 10425,
+      "discount": 0,
+      "insuranceCoverage": 0,
+      "total": 218925,
+      "status": "paid",
+      "paidAt": "2026-09-10T16:00:00.000Z",
+      "createdAt": "2026-09-10T09:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "invoiceNumber": "INV-2026-00018",
+      "patientId": 1,
+      "appointmentId": 18,
+      "admissionId": null,
+      "date": "2026-12-10",
+      "dueDate": "2026-12-24",
+      "items": [
+        {
+          "description": "Consultation - Dr. Vikram Singh",
+          "category": "consultation",
+          "quantity": 1,
+          "unitPrice": 700
+        }
+      ],
+      "subtotal": 700,
+      "tax": 35,
+      "discount": 0,
+      "insuranceCoverage": 221,
+      "total": 514,
+      "status": "paid",
+      "paidAt": "2026-12-09T06:34:22.585Z",
+      "notes": "",
+      "createdAt": "2026-12-09T06:33:20.491Z",
+      "updatedAt": "2026-12-09T06:34:22.585Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "invoiceId": 1,
+      "patientId": 1,
+      "amount": 1213,
+      "method": "upi",
+      "transactionId": "TXN98765400",
+      "status": "success",
+      "date": "2026-10-10T18:00:00.000Z",
+      "createdAt": "2026-10-10T18:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "invoiceId": 2,
+      "patientId": 1,
+      "amount": 625,
+      "method": "card",
+      "transactionId": "TXN98765537",
+      "status": "success",
+      "date": "2026-11-14T18:00:00.000Z",
+      "createdAt": "2026-11-14T18:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "invoiceId": 6,
+      "patientId": 2,
+      "amount": 599,
+      "method": "netbanking",
+      "transactionId": "TXN98765674",
+      "status": "success",
+      "date": "2026-11-09T18:00:00.000Z",
+      "createdAt": "2026-11-09T18:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "invoiceId": 8,
+      "patientId": 3,
+      "amount": 1155,
+      "method": "cash",
+      "transactionId": "TXN98765811",
+      "status": "success",
+      "date": "2026-11-24T18:00:00.000Z",
+      "createdAt": "2026-11-24T18:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "invoiceId": 12,
+      "patientId": 5,
+      "amount": 630,
+      "method": "upi",
+      "transactionId": "TXN98765948",
+      "status": "success",
+      "date": "2026-12-04T18:00:00.000Z",
+      "createdAt": "2026-12-04T18:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "invoiceId": 14,
+      "patientId": 6,
+      "amount": 1396,
+      "method": "card",
+      "transactionId": "TXN98766085",
+      "status": "success",
+      "date": "2026-11-19T18:00:00.000Z",
+      "createdAt": "2026-11-19T18:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "invoiceId": 17,
+      "patientId": 3,
+      "amount": 218925,
+      "method": "card",
+      "transactionId": "TXN55500231",
+      "status": "success",
+      "date": "2026-09-10T16:00:00.000Z",
+      "createdAt": "2026-09-10T16:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "invoiceId": 18,
+      "patientId": 1,
+      "amount": 514,
+      "method": "upi",
+      "transactionId": "TXN6798062582",
+      "status": "success",
+      "date": "2026-12-09T06:34:22.582Z",
+      "recordedBy": "patient",
+      "createdAt": "2026-12-09T06:34:22.582Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "number": "101",
+      "floor": 1,
+      "type": "general",
+      "dailyRate": 1500,
+      "beds": 4,
+      "amenities": [
+        "Fan",
+        "Common bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 2,
+      "number": "102",
+      "floor": 1,
+      "type": "semi-private",
+      "dailyRate": 3000,
+      "beds": 2,
+      "amenities": [
+        "AC",
+        "Shared bath"
+      ],
+      "status": "occupied"
+    },
+    {
+      "id": 3,
+      "number": "103",
+      "floor": 1,
+      "type": "private",
+      "dailyRate": 5500,
+      "beds": 1,
+      "amenities": [
+        "AC",
+        "TV",
+        "Attendant bed",
+        "Attached bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 4,
+      "number": "104-ICU",
+      "floor": 1,
+      "type": "icu",
+      "dailyRate": 12000,
+      "beds": 1,
+      "amenities": [
+        "Ventilator",
+        "Cardiac monitor",
+        "24x7 nursing"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 5,
+      "number": "201",
+      "floor": 2,
+      "type": "general",
+      "dailyRate": 1500,
+      "beds": 4,
+      "amenities": [
+        "Fan",
+        "Common bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 6,
+      "number": "202",
+      "floor": 2,
+      "type": "semi-private",
+      "dailyRate": 3000,
+      "beds": 2,
+      "amenities": [
+        "AC",
+        "Shared bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 7,
+      "number": "203",
+      "floor": 2,
+      "type": "private",
+      "dailyRate": 5500,
+      "beds": 1,
+      "amenities": [
+        "AC",
+        "TV",
+        "Attendant bed",
+        "Attached bath"
+      ],
+      "status": "maintenance"
+    },
+    {
+      "id": 8,
+      "number": "204-ICU",
+      "floor": 2,
+      "type": "icu",
+      "dailyRate": 12000,
+      "beds": 1,
+      "amenities": [
+        "Ventilator",
+        "Cardiac monitor",
+        "24x7 nursing"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 9,
+      "number": "301",
+      "floor": 3,
+      "type": "general",
+      "dailyRate": 1500,
+      "beds": 4,
+      "amenities": [
+        "Fan",
+        "Common bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 10,
+      "number": "302",
+      "floor": 3,
+      "type": "semi-private",
+      "dailyRate": 3000,
+      "beds": 2,
+      "amenities": [
+        "AC",
+        "Shared bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 11,
+      "number": "303",
+      "floor": 3,
+      "type": "private",
+      "dailyRate": 5500,
+      "beds": 1,
+      "amenities": [
+        "AC",
+        "TV",
+        "Attendant bed",
+        "Attached bath"
+      ],
+      "status": "available"
+    },
+    {
+      "id": 12,
+      "number": "304-ICU",
+      "floor": 3,
+      "type": "icu",
+      "dailyRate": 12000,
+      "beds": 1,
+      "amenities": [
+        "Ventilator",
+        "Cardiac monitor",
+        "24x7 nursing"
+      ],
+      "status": "available"
+    }
+  ],
+  "admissions": [
+    {
+      "id": 1,
+      "patientId": 3,
+      "roomId": 3,
+      "doctorId": 1,
+      "admitDate": "2026-09-05",
+      "dischargeDate": "2026-09-10",
+      "reason": "Elective coronary angioplasty (PTCA)",
+      "status": "discharged",
+      "invoiceId": 17,
+      "dischargeSummary": "PTCA with stent to LAD done uneventfully. Discharged in stable condition on dual antiplatelet therapy.",
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 6,
+      "roomId": 2,
+      "doctorId": 5,
+      "admitDate": "2026-12-07",
+      "dischargeDate": null,
+      "reason": "Knee arthroscopy and post-operative care",
+      "status": "admitted",
+      "invoiceId": null,
+      "dischargeSummary": "",
+      "createdAt": "2026-12-07T09:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "doctorId": 1,
+      "appointmentId": 1,
+      "patientName": "Rohan P.",
+      "rating": 5,
+      "comment": "Very thorough examination and explained everything clearly. Highly recommended!",
+      "date": "2026-10-11",
+      "createdAt": "2026-10-11T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "doctorId": 9,
+      "appointmentId": 2,
+      "patientName": "Rohan P.",
+      "rating": 4,
+      "comment": "Good doctor, slight waiting time but worth it.",
+      "date": "2026-11-15",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "patientId": 1,
+      "doctorId": 8,
+      "appointmentId": 3,
+      "patientName": "Rohan P.",
+      "rating": 5,
+      "comment": "Extremely patient and caring. The treatment worked well.",
+      "date": "2026-11-30",
+      "createdAt": "2026-11-30T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "patientId": 2,
+      "doctorId": 9,
+      "appointmentId": 7,
+      "patientName": "Aisha K.",
+      "rating": 4,
+      "comment": "Professional and knowledgeable. Clinic was clean and organised.",
+      "date": "2026-11-10",
+      "createdAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "patientId": 3,
+      "doctorId": 1,
+      "appointmentId": 9,
+      "patientName": "Suresh K.",
+      "rating": 5,
+      "comment": "Great with kids! My son was comfortable throughout.",
+      "date": "2026-11-25",
+      "createdAt": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "patientId": 5,
+      "doctorId": 7,
+      "appointmentId": 13,
+      "patientName": "Aarav J.",
+      "rating": 5,
+      "comment": "Helped me manage my knee pain without surgery. Thank you!",
+      "date": "2026-12-05",
+      "createdAt": "2026-12-05T09:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Appointment confirmed",
+      "message": "Your appointment with Dr. Arjun Mehta on 2026-12-14 at 10:30 is confirmed.",
+      "type": "appointment",
+      "read": false,
+      "link": "/patient/appointments",
+      "createdAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Lab report ready",
+      "message": "Your Complete Blood Count report is now available.",
+      "type": "lab",
+      "read": true,
+      "link": "/patient/lab-reports",
+      "createdAt": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Payment due",
+      "message": "Invoice for your consultation with Dr. Karthik Rao is pending payment.",
+      "type": "billing",
+      "read": false,
+      "link": "/patient/billing",
+      "createdAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "title": "Prescription issued",
+      "message": "Dr. Karthik Rao has issued a new prescription.",
+      "type": "prescription",
+      "read": true,
+      "link": "/patient/prescriptions",
+      "createdAt": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "title": "Health tip",
+      "message": "Regular 30-minute walks help control blood pressure. Stay active!",
+      "type": "general",
+      "read": false,
+      "link": null,
+      "createdAt": "2026-12-07T10:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "title": "Appointment confirmed",
+      "message": "Your appointment with Dr. Lakshmi Menon is confirmed.",
+      "type": "appointment",
+      "read": false,
+      "link": "/patient/appointments",
+      "createdAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "userId": 201,
+      "title": "New support ticket",
+      "message": "Rohan Patel raised a ticket: \"Insurance claim status\".",
+      "type": "general",
+      "read": true,
+      "link": "/staff/support",
+      "createdAt": "2026-12-06T10:00:00.000Z",
+      "updatedAt": "2026-12-09T12:06:55.879Z"
+    },
+    {
+      "id": 8,
+      "userId": 6,
+      "title": "Appointment confirmed",
+      "message": "Your appointment with Dr. Meera Nair on 2026-12-09 at 11:00 is confirmed.",
+      "type": "appointment",
+      "read": false,
+      "link": "/patient/appointments",
+      "createdAt": "2026-12-09T06:26:50.085Z"
+    },
+    {
+      "id": 9,
+      "userId": 1,
+      "title": "Appointment requested",
+      "message": "Dr. Vikram Singh on 2026-12-10 at 12:00 (token #1). Pay the consultation fee to confirm instantly.",
+      "type": "appointment",
+      "read": false,
+      "link": "/patient/appointments",
+      "createdAt": "2026-12-09T06:33:20.496Z"
+    },
+    {
+      "id": 10,
+      "userId": 106,
+      "title": "New appointment",
+      "message": "Rohan Patel booked 2026-12-10 at 12:00.",
+      "type": "appointment",
+      "read": false,
+      "link": "/staff/appointments",
+      "createdAt": "2026-12-09T06:33:20.498Z"
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "title": "Payment successful",
+      "message": "₹514 paid for INV-2026-00018. Transaction ID: TXN6798062582.",
+      "type": "billing",
+      "read": false,
+      "link": "/patient/billing",
+      "createdAt": "2026-12-09T06:34:22.589Z"
+    },
+    {
+      "id": 12,
+      "userId": 1,
+      "title": "Support replied",
+      "message": "New reply on \"Insurance claim status\"",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:22.185Z"
+    },
+    {
+      "id": 13,
+      "userId": 2,
+      "title": "Ticket closed",
+      "message": "Your ticket \"Unable to download lab report\" is now closed.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:31.735Z"
+    },
+    {
+      "id": 14,
+      "userId": 1,
+      "title": "Ticket closed",
+      "message": "Your ticket \"Insurance claim status\" is now closed.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:34.621Z"
+    },
+    {
+      "id": 15,
+      "userId": 2,
+      "title": "Ticket open",
+      "message": "Your ticket \"Unable to download lab report\" is now open.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:41.045Z"
+    },
+    {
+      "id": 16,
+      "userId": 1,
+      "title": "Ticket open",
+      "message": "Your ticket \"Request for medical certificate\" is now open.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:49.305Z"
+    },
+    {
+      "id": 17,
+      "userId": 1,
+      "title": "Ticket open",
+      "message": "Your ticket \"Insurance claim status\" is now open.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:07:55.540Z"
+    },
+    {
+      "id": 18,
+      "userId": 2,
+      "title": "Ticket closed",
+      "message": "Your ticket \"Unable to download lab report\" is now closed.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:08:08.389Z"
+    },
+    {
+      "id": 19,
+      "userId": 1,
+      "title": "Ticket in-progress",
+      "message": "Your ticket \"Insurance claim status\" is now in-progress.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:08:15.067Z"
+    },
+    {
+      "id": 20,
+      "userId": 1,
+      "title": "Ticket in-progress",
+      "message": "Your ticket \"Request for medical certificate\" is now in-progress.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:08:21.490Z"
+    },
+    {
+      "id": 21,
+      "userId": 1,
+      "title": "Ticket closed",
+      "message": "Your ticket \"Request for medical certificate\" is now closed.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:08:31.359Z"
+    },
+    {
+      "id": 22,
+      "userId": 1,
+      "title": "Ticket closed",
+      "message": "Your ticket \"Insurance claim status\" is now closed.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:15:32.617Z"
+    },
+    {
+      "id": 23,
+      "userId": 1,
+      "title": "Ticket in-progress",
+      "message": "Your ticket \"Insurance claim status\" is now in-progress.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:23:45.725Z"
+    },
+    {
+      "id": 24,
+      "userId": 1,
+      "title": "Ticket open",
+      "message": "Your ticket \"Request for medical certificate\" is now open.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:23:47.375Z"
+    },
+    {
+      "id": 25,
+      "userId": 2,
+      "title": "Ticket open",
+      "message": "Your ticket \"Unable to download lab report\" is now open.",
+      "type": "general",
+      "read": false,
+      "link": "/patient/support",
+      "createdAt": "2026-12-09T12:23:52.833Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": 1,
+      "patientId": 1,
+      "subject": "Insurance claim status",
+      "category": "billing",
+      "priority": "medium",
+      "status": "in-progress",
+      "messages": [
+        {
+          "from": "patient",
+          "authorName": "Rohan Patel",
+          "text": "I submitted my insurance documents for the cardiology visit. Could you share the claim status?",
+          "date": "2026-12-06T11:00:00.000Z"
+        },
+        {
+          "from": "staff",
+          "authorName": "Billing Desk",
+          "text": "Hi Rohan, your claim has been forwarded to Star Health. We expect approval within 3-5 working days.",
+          "date": "2026-12-07T15:30:00.000Z"
+        },
+        {
+          "from": "staff",
+          "authorName": "Hospital Admin",
+          "text": "hi",
+          "date": "2026-12-09T12:07:22.183Z"
+        }
+      ],
+      "createdAt": "2026-12-06T11:00:00.000Z",
+      "updatedAt": "2026-12-09T12:23:45.723Z"
+    },
+    {
+      "id": 2,
+      "patientId": 1,
+      "subject": "Request for medical certificate",
+      "category": "medical-records",
+      "priority": "low",
+      "status": "open",
+      "messages": [
+        {
+          "from": "patient",
+          "authorName": "Rohan Patel",
+          "text": "I need a fitness certificate for my office after my viral fever.",
+          "date": "2026-11-17T09:00:00.000Z"
+        },
+        {
+          "from": "staff",
+          "authorName": "Front Office",
+          "text": "Your certificate is ready. You can collect it from the reception or we can email it.",
+          "date": "2026-11-18T12:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-11-17T09:00:00.000Z",
+      "updatedAt": "2026-12-09T12:23:47.373Z"
+    },
+    {
+      "id": 3,
+      "patientId": 2,
+      "subject": "Unable to download lab report",
+      "category": "technical",
+      "priority": "high",
+      "status": "open",
+      "messages": [
+        {
+          "from": "patient",
+          "authorName": "Aisha Khan",
+          "text": "The download button for my HbA1c report is not working.",
+          "date": "2026-12-08T18:20:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-08T18:20:00.000Z",
+      "updatedAt": "2026-12-09T12:23:52.831Z"
+    }
+  ]
+}
